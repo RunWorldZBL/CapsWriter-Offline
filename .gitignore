@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+ develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Project runtime / bundled binaries
+internal/
+core/server/engines/llama/bin/
+
+# Machine learning models (large binary files, user downloads separately)
+models/*/
+!models/*.py
+!models/*.ipynb
+models/*.mp3
+
+# Personal diary audio / transcripts (privacy)
+[0-9][0-9][0-9][0-9]/
+
+# Agent / IDE workspace
+.claude/
+.superpowers/
+
+# Personal screenshots / user uploads (project images live in assets/)
+img/
+
+# Personal hotwords (users create their own)
+hot.txt
+hot-rule.txt
+hot-server.txt
+hot-rectify.txt
+
+# Node / frontend
+webui/node_modules/
+webui/dist/
+webui/.vite/
+
+# Frontend build output (regenerable, keep source only)
+core/client/web/static/assets/
+core/client/web/static/index.html
+
+# Built executables (distributed via Releases)
+*.exe
+
+# Misc
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
