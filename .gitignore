@@ -61,6 +61,7 @@ models/*.mp3
 # Agent / IDE workspace
 .claude/
 .superpowers/
+.serena/
 
 # Personal screenshots / user uploads (project images live in assets/)
 img/
